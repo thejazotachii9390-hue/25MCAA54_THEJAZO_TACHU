@@ -17,10 +17,11 @@ Here are some of the things I've been working on:
 
 🏡 [Dream Home Listings](https://github.com/thejazotachii9390-hue/dream-home-listings) — A web application built with TypeScript.
 📋 [Leave-Management](https://github.com/thejazotachii9390-hue/Leave-Management) — A functional JavaScript application for managing leave requests.
+🛡️ [Cyber-Security-Internship](https://github.com/thejazotachii9390-hue/Cyber-Security-Internship) — Project and work completed during my cybersecurity internship.
 
 🏅 Certifications & Achievements
 
-I am dedicated to upskilling and have earned several industry-recognized certifications:
+I am dedicated to upskilling and have earned several industry-recognized certifications. You can view all my official certificates in my [My-Certificates Repository](https://github.com/thejazotachii9390-hue/My-Certificates).
 
 🛡️ Cybersecurity & Networking
 Cisco Certified Support Technician (CCST) Cybersecurity — Cisco (Issued: Sept 2025)
