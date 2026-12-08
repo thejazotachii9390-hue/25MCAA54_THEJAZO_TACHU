@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=00FF00&height=200&section=header&text=Hello%20There!%20I'm%20Thejazo%20Tachü&fontSize=40&fontAlignY=35&fontColor=ffffff&animation=twinkling" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=00FF00&height=200&section=header&text=Hello%20There!%20I'm%20Thejazo%20Tachu&fontSize=40&fontAlignY=35&fontColor=ffffff&animation=twinkling" />
 </div>
 
 <h3 align="center">MCA Student @ Kristu Jayanti (Deemed to be University) | Roll No: 25MCAA54</h3>
@@ -27,3 +27,31 @@
 [+] Degree  : Master of Computer Applications (MCA)
 [+] College : Kristu Jayanti (Deemed to be University)
 [+] ID      : 25MCAA54
+🚀 Featured Projects
+Project	Description
+🏡 Dream Home Listings	A web application built with TypeScript.
+📋 Leave-Management	A functional JavaScript application for managing leave requests.
+🛡️ Cyber-Security-Internship	Hands-on project and work completed during my cybersecurity internship.
+🏅 Certifications & Achievements
+You can view all my official certificates in my My-Certificates Repository.
+
+🛡️ Cybersecurity & Networking
+
+Cisco Certified Support Technician (CCST) Cybersecurity — Cisco (Sept 2025)
+
+Ethical Hacking Essentials (EHE) — EC-Council
+
+💻 Software Development & DevOps
+
+Professional DevOps — Infosys Springboard (Sept 2026)
+
+Mobile Development with Android — Infosys Springboard (Oct 2026)
+
+Java Programming Fundamentals — Infosys Springboard (Oct 2025)
+
+📊 Data & Analytics
+
+Data Analytics Certification — Qlik (Dec 2025 | Score: 87)
+
+🤝 Initiate Connection
+<p align="center"> <a href="https://www.linkedin.com/in/thejazo-tachu-297b3a379"> <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /> </a> <a href="mailto:25mcaa54@kristujayanti.com"> <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /> </a> </p><div align="center"> <img src="https://capsule-render.vercel.app/api?type=waving&color=00FF00&height=100&section=footer" /> </div> ```
